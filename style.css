@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section{
+    position: absolute;
+    background-color: black;
+}
+
+.box1{ 
+    top: 25vh; left: 0;    width: 25vw; height: 10vh; 
+}
+
+.box2{ 
+    top: 25vh; left: 30vw; width: 20vw; height: 20vh;
+}
+
+.box3{ 
+    top: 25vh; left: 55vw; width: 20vw; height: 20vh; 
+}
+
+.box4{ 
+    top: 45vh; right: 0;   width: 20vw; height: 20vh; 
+}
+
+.s1{ 
+    top: 40vh; left: 0;    width: 7vw; height: 5vh;
+}
+
+.s2{
+    top: 40vh; left: 9vw;  width: 7vw; height: 5vh; 
+}
+
+.s3{
+    top: 40vh; left: 18vw; width: 7vw; height: 5vh;
+}
+
+.sq1{
+    top: 17vh; left: 16vw; width: 4vw; height: 7vh;
+}
+
+.sq2{
+    top: 17vh; left: 21vw; width: 4vw; height: 7vh; 
+}
+
+.sq3{ 
+    top: 46vh; left: 68vw; width: 4vw; height: 7vh;
+}
+.sq4{
+    top: 54vh; left: 68vw; width: 4vw; height: 7vh;
+}
+
+.t1{ 
+    top: 11vh; left: 45vw; width: 6vw; height: 6vh; 
+}
+
+.t2{
+    top: 11vh; left: 52vw; width: 5vw; height: 6vh;
+}
+
+.t3{ 
+    top: 18vh; left: 45vw; width: 6vw; height: 6vh; 
+}
+
+.t4{
+    top: 18vh; left: 52vw; width: 5vw; height: 6vh; 
+}
+
+.b1{
+    top: 46vh; left: 45vw; width: 6vw; height: 6vh; 
+}
+
+.b2{ 
+    top: 46vh; left: 52vw; width: 5vw; height: 6vh; 
+}
+
+.b3{ 
+    top: 53vh; left: 45vw; width: 6vw; height: 6vh; 
+}
+
+.b4{ 
+    top: 53vh; left: 52vw; width: 5vw; height: 6vh; 
+}
+
+.ss1{
+    top: 25vh; left: 80vw; width: 6vw; height: 5vh; 
+}
+
+.ss2{
+    top: 25vh; left: 87vw; width: 6vw; height: 5vh; 
+}
+
+.ss3{
+    top: 25vh; left: 94vw; width: 6vw; height: 5vh; 
+}
+
+.ss4{
+    top: 35vh; left: 80vw; width: 6vw; height: 5vh;
+}
+
+.ss5{
+    top: 35vh; left: 87vw; width: 6vw; height: 5vh; 
+}
+
+.ss6{ 
+    top: 35vh; left: 94vw; width: 6vw; height: 5vh;
+}
+
+.e1{ 
+    top: 75vh; left: 5vw;  width: 10vw; height: 10vh;
+}
+
+.e2{
+    top: 75vh; left: 25vw; width: 10vw; height: 10vh;
+}
+
+.bar1{  
+    top: 79vh; left: 10vw; width: 20vw; height: 2vh; 
+}
+
+.bar2{
+    top: 70vh; left: 29vw; width: 2vw;  height: 20vh;
+}
+
+
+@media screen and (max-aspect-ratio: 1/1) {
+
+    .box1 {
+        top: 75vh; left: 25vw; width: 10vw; height: 25vh;
+    }
+
+    .box2 {
+        top: 50vh; left: 25vw; width: 20vw; height: 20vh;
+    }
+
+    .box3 {
+        top: 25vh; left: 25vw; width: 20vw; height: 20vh;
+    }
+
+    .box4 {
+        top: 0vh; left: 45vw; width: 20vw; height: 20vh; right: auto;
+    }
+
+    .s1 {
+        top: 93vh; left: 40vw; width: 5vw; height: 7vh;
+    }
+
+    .s2 {
+        top: 84vh; left: 40vw; width: 5vw; height: 7vh;
+    }
+
+    .s3 {
+        top: 75vh; left: 40vw; width: 5vw; height: 7vh;
+    }
+
+    .sq1 {
+        top: 80vh; left: 17vw; width: 7vw; height: 4vh;
+    }
+
+    .sq2 {
+        top: 75vh; left: 17vw; width: 7vw; height: 4vh;
+    }
+
+    .sq3 {
+        top: 28vh; left: 46vw; width: 7vw; height: 4vh;
+    }
+
+    .sq4 {
+        top: 28vh; left: 54vw; width: 7vw; height: 4vh;
+    }
+
+    .t1 {
+        top: 49vh; left: 11vw; width: 6vw; height: 6vh;
+    }
+
+    .t2 {
+        top: 43vh; left: 11vw; width: 6vw; height: 5vh;
+    }
+
+    .t3 {
+        top: 49vh; left: 18vw; width: 6vw; height: 6vh;
+    }
+
+    .t4 {
+        top: 43vh; left: 18vw; width: 6vw; height: 5vh;
+    }
+
+    .b1 {
+        top: 49vh; left: 46vw; width: 6vw; height: 6vh;
+    }
+
+    .b2 {
+        top: 43vh; left: 46vw; width: 6vw; height: 5vh;
+    }
+
+    .b3 {
+        top: 49vh; left: 53vw; width: 6vw; height: 6vh;
+    }
+
+    .b4 {
+        top: 43vh; left: 53vw; width: 6vw; height: 5vh;
+    }
+
+    .ss1 {
+        top: 14vh; left: 25vw; width: 5vw; height: 6vh;
+    }
+
+    .ss2 {
+        top: 7vh; left: 25vw; width: 5vw; height: 6vh;
+    }
+
+    .ss3 {
+        top: 0vh; left: 25vw; width: 5vw; height: 6vh;
+    }
+
+    .ss4 {
+        top: 14vh; left: 35vw; width: 5vw; height: 6vh;
+    }
+
+    .ss5 {
+        top: 7vh; left: 35vw; width: 5vw; height: 6vh;
+    }
+
+    .ss6 {
+        top: 0vh; left: 35vw; width: 5vw; height: 6vh;
+    }
+
+    .e1 {
+        top: 85vh; left: 75vw; width: 10vw; height: 10vh;
+    }
+
+    .e2 {
+        top: 65vh; left: 75vw; width: 10vw; height: 10vh;
+    }
+
+    .bar1 {
+        top: 70vh; left: 79vw; width: 2vw; height: 20vh;
+    }
+
+    .bar2 {
+        top: 69vh; left: 70vw; width: 20vw; height: 2vh;
+    }
+}
